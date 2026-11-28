@@ -6,6 +6,7 @@
 
 
 My first and usseles vibecode project, thanks to claude 
+
 An overlay for the single-player game **Tasty Planet** (Steam). It reads the game's memory (no code injection or hooks, nothing is written to the game) and draws on top of the game window:
 
 - **green / red circles**: what you can eat now and what you can't;
