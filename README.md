@@ -6,6 +6,7 @@
 
 
 My first and usseles vibecode project, thanks to claude 
+Setting are only in russian language, if someone really will use it, all add language change
 
 An overlay for the single-player game **Tasty Planet** (Steam). It reads the game's memory (no code injection or hooks, nothing is written to the game) and draws on top of the game window:
 
